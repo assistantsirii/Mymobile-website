@@ -1,0 +1,1 @@
+<?php if(session_status()===PHP_SESSION_NONE){session_start();} $id=(int)($_GET['id']??0); if(isset($_SESSION['compare'])){ $_SESSION['compare']=array_values(array_filter($_SESSION['compare'], fn($x)=>$x!=$id)); } header('Location: compare.php');
